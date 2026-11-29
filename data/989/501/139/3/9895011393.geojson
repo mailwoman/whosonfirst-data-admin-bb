@@ -9,6 +9,18 @@
     "geom:bbox":"-59.58697,13.21439,-59.58697,13.21439",
     "geom:latitude":13.21439,
     "geom:longitude":-59.58697,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Mose Bottom",
+    "gn:country_code":"BB",
+    "gn:dem":284,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894574,
+    "gn:latitude":13.21439,
+    "gn:longitude":-59.58697,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Mose Bottom",
+    "gn:timezone":"America/Barbados",
     "iso:country":"BB",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669477 (Saint Thomas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894574: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894574"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895011393,
-    "wof:lastmodified":1795735110,
+    "wof:lastmodified":1795932357,
     "wof:name":"Mose Bottom",
     "wof:parent_id":85669477,
     "wof:placetype":"locality",

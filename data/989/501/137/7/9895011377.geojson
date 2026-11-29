@@ -9,6 +9,18 @@
     "geom:bbox":"-59.50555,13.17265,-59.50555,13.17265",
     "geom:latitude":13.17265,
     "geom:longitude":-59.50555,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Roebuck Street",
+    "gn:country_code":"BB",
+    "gn:dem":199,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894016,
+    "gn:latitude":13.17265,
+    "gn:longitude":-59.50555,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Roebuck Street",
+    "gn:timezone":"America/Barbados",
     "iso:country":"BB",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669451 (Saint John), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894016: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894016"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895011377,
-    "wof:lastmodified":1795735110,
+    "wof:lastmodified":1795932357,
     "wof:name":"Roebuck Street",
     "wof:parent_id":85669451,
     "wof:placetype":"locality",

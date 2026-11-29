@@ -9,6 +9,18 @@
     "geom:bbox":"-59.62664,13.15709,-59.62664,13.15709",
     "geom:latitude":13.15709,
     "geom:longitude":-59.62664,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Thorpes",
+    "gn:country_code":"BB",
+    "gn:dem":84,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894004,
+    "gn:latitude":13.15709,
+    "gn:longitude":-59.62664,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Thorpes",
+    "gn:timezone":"America/Barbados",
     "iso:country":"BB",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669449 (Saint James), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894004: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894004"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895011372,
-    "wof:lastmodified":1795735110,
+    "wof:lastmodified":1795932357,
     "wof:name":"Thorpes",
     "wof:parent_id":85669449,
     "wof:placetype":"locality",

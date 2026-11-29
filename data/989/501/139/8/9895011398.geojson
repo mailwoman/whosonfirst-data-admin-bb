@@ -9,6 +9,18 @@
     "geom:bbox":"-59.55556,13.19236,-59.55556,13.19236",
     "geom:latitude":13.19236,
     "geom:longitude":-59.55556,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Braggs Hill",
+    "gn:country_code":"BB",
+    "gn:dem":330,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894585,
+    "gn:latitude":13.19236,
+    "gn:longitude":-59.55556,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Braggs Hill",
+    "gn:timezone":"America/Barbados",
     "iso:country":"BB",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669457 (Saint Joseph), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894585: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894585"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895011398,
-    "wof:lastmodified":1795735110,
+    "wof:lastmodified":1795932357,
     "wof:name":"Braggs Hill",
     "wof:parent_id":85669457,
     "wof:placetype":"locality",
