@@ -9,6 +9,18 @@
     "geom:bbox":"-59.43432,13.14275,-59.43432,13.14275",
     "geom:latitude":13.14275,
     "geom:longitude":-59.43432,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Phinneys",
+    "gn:country_code":"BB",
+    "gn:dem":36,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894589,
+    "gn:latitude":13.14275,
+    "gn:longitude":-59.43432,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Phinneys",
+    "gn:timezone":"America/Barbados",
     "iso:country":"BB",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669473 (Saint Philip), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894589: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894589"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895011399,
-    "wof:lastmodified":1795735110,
+    "wof:lastmodified":1795932357,
     "wof:name":"Phinneys",
     "wof:parent_id":85669473,
     "wof:placetype":"locality",

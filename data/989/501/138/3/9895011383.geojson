@@ -9,6 +9,18 @@
     "geom:bbox":"-59.55335,13.13953,-59.55335,13.13953",
     "geom:latitude":13.13953,
     "geom:longitude":-59.55335,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Hilbury",
+    "gn:country_code":"BB",
+    "gn:dem":145,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894030,
+    "gn:latitude":13.13953,
+    "gn:longitude":-59.55335,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Hilbury",
+    "gn:timezone":"America/Barbados",
     "iso:country":"BB",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669445 (Saint George), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894030: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894030"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895011383,
-    "wof:lastmodified":1795735110,
+    "wof:lastmodified":1795932357,
     "wof:name":"Hilbury",
     "wof:parent_id":85669445,
     "wof:placetype":"locality",

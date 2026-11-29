@@ -9,6 +9,18 @@
     "geom:bbox":"-59.50127,13.18149,-59.50127,13.18149",
     "geom:latitude":13.18149,
     "geom:longitude":-59.50127,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Gall Hill",
+    "gn:country_code":"BB",
+    "gn:dem":251,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894017,
+    "gn:latitude":13.18149,
+    "gn:longitude":-59.50127,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Gall Hill",
+    "gn:timezone":"America/Barbados",
     "iso:country":"BB",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669451 (Saint John), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894017: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894017"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895011378,
-    "wof:lastmodified":1795735110,
+    "wof:lastmodified":1795932357,
     "wof:name":"Gall Hill",
     "wof:parent_id":85669451,
     "wof:placetype":"locality",

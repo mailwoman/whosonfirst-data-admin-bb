@@ -9,6 +9,18 @@
     "geom:bbox":"-59.56611,13.22292,-59.56611,13.22292",
     "geom:latitude":13.22292,
     "geom:longitude":-59.56611,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Saint Sylvans",
+    "gn:country_code":"BB",
+    "gn:dem":58,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11893984,
+    "gn:latitude":13.22292,
+    "gn:longitude":-59.56611,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Saint Sylvans",
+    "gn:timezone":"America/Barbados",
     "iso:country":"BB",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669457 (Saint Joseph), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11893984: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11893984"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895011366,
-    "wof:lastmodified":1795735110,
+    "wof:lastmodified":1795932357,
     "wof:name":"Saint Sylvans",
     "wof:parent_id":85669457,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"-59.49092,13.13404,-59.49092,13.13404",
     "geom:latitude":13.13404,
     "geom:longitude":-59.49092,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Chapel",
+    "gn:country_code":"BB",
+    "gn:dem":77,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11894031,
+    "gn:latitude":13.13404,
+    "gn:longitude":-59.49092,
+    "gn:modification_date":"2018-07-06",
+    "gn:name":"Chapel",
+    "gn:timezone":"America/Barbados",
     "iso:country":"BB",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669473 (Saint Philip), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11894031: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11894031"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895011384,
-    "wof:lastmodified":1795735110,
+    "wof:lastmodified":1795932357,
     "wof:name":"Chapel",
     "wof:parent_id":85669473,
     "wof:placetype":"locality",

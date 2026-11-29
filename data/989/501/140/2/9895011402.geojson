@@ -9,6 +9,18 @@
     "geom:bbox":"-59.57214,13.129,-59.57214,13.129",
     "geom:latitude":13.129,
     "geom:longitude":-59.57214,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Parish Land",
+    "gn:country_code":"BB",
+    "gn:dem":55,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13442185,
+    "gn:latitude":13.129,
+    "gn:longitude":-59.57214,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Parish Land",
+    "gn:timezone":"America/Barbados",
     "iso:country":"BB",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669445 (Saint George), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13442185: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13442185"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895011402,
-    "wof:lastmodified":1795735110,
+    "wof:lastmodified":1795932357,
     "wof:name":"Parish Land",
     "wof:parent_id":85669445,
     "wof:placetype":"locality",
